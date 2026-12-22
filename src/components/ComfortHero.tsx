@@ -17,7 +17,7 @@ export function ComfortHero({ isArabic, animateIn = false }: { isArabic: boolean
   const step = (i: number) => ({ '--i': i } as React.CSSProperties);
 
   return (
-    <section className="relative isolate pb-16 pt-[calc(var(--header-h)+2.5rem)] sm:pb-20 lg:pt-[calc(var(--header-h)+4.5rem)]">
+    <section className="corporate-hero relative isolate pb-16 pt-[calc(var(--header-h)+2.5rem)] sm:pb-20 lg:pt-[calc(var(--header-h)+4.5rem)]">
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-[1.12fr_0.88fr] lg:gap-16 lg:px-8">
         <div className={`max-w-2xl ${enter}`}>
           <p className="eyebrow" style={step(0)}>
@@ -55,7 +55,7 @@ export function ComfortHero({ isArabic, animateIn = false }: { isArabic: boolean
 
         <div className={enter}>
           <figure
-            className="relative aspect-[16/11] overflow-hidden rounded-[var(--radius-panel)] border border-gold-400/30 bg-obsidian-900 shadow-pop lg:aspect-[5/6]"
+            className="corporate-photo relative aspect-[16/11] overflow-hidden rounded-[var(--radius-panel)] border border-gold-400/30 bg-obsidian-900 shadow-pop lg:aspect-[5/6]"
             style={step(2)}
           >
             <img

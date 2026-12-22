@@ -1,0 +1,49 @@
+/* Corporate light theme. Original tokens remain available to Digital Studio. */
+[data-mode='corporate'] { color-scheme: light; }
+body { background: #f5f5f7; }
+[data-mode='corporate'] {
+ --c-obsidian-950: 255 255 255; --c-obsidian-900: 245 245 247;
+ --c-obsidian-850: 240 242 241; --c-obsidian-800: 232 237 234;
+ --c-obsidian-700: 215 223 219; --c-obsidian-600: 183 196 189;
+ --c-text: 29 29 31; --c-slate-100: 40 45 42; --c-slate-200: 53 61 57;
+ --c-slate-300: 66 76 70; --c-slate-400: 90 100 94; --c-slate-500: 105 114 108;
+ --c-gold-300: 145 108 42; --c-gold-400: 156 123 59;
+ --c-accent: 0 117 78; --c-accent-soft: 0 99 66;
+ --c-emerald-400: 0 117 78; --c-emerald-500: 0 117 78;
+ --c-paper: 245 245 247; --border: rgb(0 0 0 / .09);
+ --border-soft: rgb(0 0 0 / .06); --border-control: rgb(0 0 0 / .28);
+ --font-display: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+ --shadow-card: 0 3px 20px rgb(0 0 0 / .025);
+ --shadow-pop: 0 20px 60px rgb(0 0 0 / .09);
+ color: #1d1d1f;
+}
+[data-mode='corporate'] .text-white { color: #1d1d1f; }
+[data-mode='corporate'] [class*='border-white'] { border-color: rgb(0 0 0 / .09); }
+[data-mode='corporate'] .app-wash { display: none; }
+[data-mode='corporate'] header { background: rgb(255 255 255 / .94); border-color: #e9e9e9; }
+[data-mode='corporate'] .btn { border-radius: 999px; box-shadow: none; }
+[data-mode='corporate'] .btn-primary { color: #fff; background: #00754e; }
+[data-mode='corporate'] .btn-secondary { color: #00754e; border-color: #00754e; background: transparent; }
+[data-mode='corporate'] button.bg-accent { color: white; }
+[data-mode='corporate'] .section { padding-block: clamp(4rem, 8vw, 7rem); }
+[data-mode='corporate'] .card { border-radius: 24px; }
+[data-mode='corporate'] .section-title { letter-spacing: -.045em; }
+[data-mode='corporate'] .eyebrow { color: #6b6b70; }
+[data-mode='corporate'] .card-photo-media { opacity: .12; }
+[data-mode='corporate'] .card-photo-media::after { background: linear-gradient(0deg,#f5f5f7,transparent); }
+@media(min-width:1024px){[data-mode='corporate'] #navbar-logo-target img{height:48px;} }
+[data-mode='corporate'] .corporate-brand { position:relative;width:156px;height:52px;overflow:hidden; }
+[data-mode='corporate'] #navbar-logo-target .corporate-brand-image { width:110px;max-width:none;height:auto;clip-path:inset(0 53% 0 0); }
+.corporate-wordmark { position:absolute;left:51px;top:11px;font-size:20px;letter-spacing:-.7px;font-weight:700;line-height:1; }
+.corporate-wordmark small { display:block;font-size:8px;letter-spacing:.15px;font-weight:500;margin-top:5px; }
+[data-mode='corporate'] footer img[src='/expedia-latest-logo.png'] { background:#0f1519;padding:8px;border-radius:12px; }
+[data-mode='corporate'] .shadow-2xl { box-shadow:0 12px 35px rgb(0 0 0 / .06); }
+
+/* Owner-selected split hero: original layout, light corporate palette. */
+.corporate-hero h1 { letter-spacing: -.045em; font-size: clamp(2.6rem,4.7vw,4.1rem); }
+.corporate-hero .eyebrow { color:#786239; }
+[data-mode='corporate'] .corporate-photo { border:1px solid #d7b56d66; box-shadow:0 18px 55px rgb(30 45 35 / .08); }
+[data-mode='corporate'] .corporate-photo figcaption { background:linear-gradient(0deg,rgba(7,10,13,.94),rgba(7,10,13,.6) 55%,transparent); }
+[data-mode='corporate'] .corporate-photo figcaption .text-white { color:#f4f3ef; }
+[data-mode='corporate'] .corporate-photo figcaption .text-gold-300 { color:#e4c78a; }
+@media(max-width:640px){.corporate-hero h1{font-size:2.8rem}.corporate-hero .btn-lg{font-size:14px}}
