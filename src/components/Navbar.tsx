@@ -218,7 +218,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           <a
             href="/"
             onClick={handleHomeClick}
-            className={`group flex items-center transition-opacity duration-500 ${
+            className={`corporate-brand group flex items-center transition-opacity duration-500 ${
               mode === 'digital' && !isLogoDocked ? 'pointer-events-none opacity-0' : 'opacity-100'
             }`}
           >
@@ -227,8 +227,9 @@ export const Navbar: React.FC<NavbarProps> = ({
               alt="Expedia Business Services"
               width="940"
               height="420"
-              className="h-12 w-auto object-contain sm:h-14 xl:h-16"
+              className="corporate-brand-image h-12 w-auto object-contain sm:h-14 xl:h-16"
             />
+            {mode === 'corporate' && <span className="corporate-wordmark" aria-hidden="true">Expedia<small>Business &amp; Services</small></span>}
           </a>
         </div>
 
